@@ -11,36 +11,21 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+1. Create a New Sketch: Open Autodesk Fusion 360, select the XY plane, click on Create Sketch, and use the Line and Rectangle tools to draw the basic fork-shaped profile according to the given engineering drawing. 
+2. Draw the Main Profile: Use the Rectangle tool to create the main body with an overall length of 52 mm and width of 32 mm, then draw the central rectangular slot to form the two parallel arms. 
+3. Apply Dimensions: Select the Sketch Dimension (D) tool and specify the required dimensions, including 52 mm overall length, 32 mm width, 18 mm slot opening, and 11 mm arm thickness to maintain accurate proportions. 
+4. Create Circular Profiles: Select the Circle tool and draw the required circular holes with a diameter of 16 mm (Ø16) at the rounded ends of both arms, ensuring that their centres are properly aligned. 
+5. Apply Radius: Use the Sketch Fillet tool to create the rounded outer ends of the two arms, applying an R16 mm radius based on the 32 mm overall width to obtain a smooth semicircular profile. 
+6. Trim Unwanted Lines: Select the Trim tool (T) and remove unnecessary overlapping lines, extra circular portions, and unwanted sketch segments to obtain a clean fork-shaped profile with properly aligned holes. 
+7. Extrude the Main Body: Finish the sketch, select the required closed profile, choose the Extrude command (E), and provide the required 20 mm thickness according to the drawing to create the three-dimensional body. 
+8. Create the Cylindrical Extension: Select the Circle tool on the required face, draw a circular profile with an 18 mm diameter, and use the Extrude command to create the cylindrical extension with a length of 32 mm.
+9. Create the Required Cutouts: Use the Extrude Cut operation to create the central opening and circular holes through the arms, maintaining the specified 18 mm slot dimension and 16 mm hole diameter. 
+10.Final Inspection and Save: Inspect the completed 3D model using the Isometric view, verify the dimensions, diameter, radius, arm thickness, and cylindrical extension according to the engineering drawing, and save the final design. 
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="1036" height="732" alt="WhatsApp Image 2026-11-30 at 6 31 15 PM" src="https://github.com/user-attachments/assets/a7e76f1e-4613-4936-9e67-ae28d1557e1e" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
